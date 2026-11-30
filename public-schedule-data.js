@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-11-29T07:49:31.501Z",
+  "updatedAt": "2026-11-30T10:04:30.612Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -9,8 +9,8 @@ window.TEACHER_PUBLIC_SCHEDULE = {
     "showTeacherName": false,
     "baseTimeZone": "UTC+08:00",
     "baseTimeZoneLabel": "台北（GMT+8）",
-    "displayTimeZone": "UTC+09:00",
-    "displayTimeZoneLabel": "東京（GMT+9）",
+    "displayTimeZone": "UTC+08:00",
+    "displayTimeZoneLabel": "台北（GMT+8）",
     "customTimeZones": []
   },
   "students": [
@@ -6393,6 +6393,16 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "start": "18:00",
       "end": "20:00",
       "completed": false
+    },
+    {
+      "id": "179603304946610841b8fc720a8",
+      "mode": "teacher",
+      "date": "2026-12-02",
+      "start": "20:00",
+      "end": "20:30",
+      "completed": false,
+      "studentNameBase64": "U2hhcm9u",
+      "studentKeyBase64": "c2hhcm9u"
     }
   ],
   "untimedGeneralDates": []
