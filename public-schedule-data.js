@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-01T10:30:58.764Z",
+  "updatedAt": "2026-12-02T21:58:42.504Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -5774,8 +5774,8 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "id": "1794316316041d13b36bd58099",
       "mode": "teacher",
       "date": "2026-12-07",
-      "start": "18:30",
-      "end": "20:00",
+      "start": "18:00",
+      "end": "19:30",
       "completed": false,
       "studentNameBase64": "Tmljb2xl",
       "studentKeyBase64": "bmljb2xl"
@@ -5963,7 +5963,7 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "mode": "teacher",
       "date": "2026-12-21",
       "start": "06:40",
-      "end": "18:00",
+      "end": "22:00",
       "completed": false
     },
     {
@@ -6415,6 +6415,56 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "completed": false,
       "studentNameBase64": "WkVZSQ==",
       "studentKeyBase64": "emV5aQ=="
+    },
+    {
+      "id": "17962063971913b224d1f095db8",
+      "mode": "teacher",
+      "date": "2026-12-06",
+      "start": "14:20",
+      "end": "15:50",
+      "completed": false,
+      "studentNameBase64": "SGF6ZWwgQ2hlZQ==",
+      "studentKeyBase64": "aGF6ZWwgY2hlZQ=="
+    },
+    {
+      "id": "1796248590315385ea1a61c0df",
+      "mode": "teacher",
+      "date": "2026-12-10",
+      "start": "06:00",
+      "end": "06:40",
+      "completed": false,
+      "studentNameBase64": "TGVubw==",
+      "studentKeyBase64": "bGVubw=="
+    },
+    {
+      "id": "1796248590315ccc0b9f208c9",
+      "mode": "teacher",
+      "date": "2026-12-17",
+      "start": "06:00",
+      "end": "06:40",
+      "completed": false,
+      "studentNameBase64": "TGVubw==",
+      "studentKeyBase64": "bGVubw=="
+    },
+    {
+      "id": "17962485903156754357b879a18",
+      "mode": "teacher",
+      "date": "2026-12-24",
+      "start": "06:00",
+      "end": "06:40",
+      "completed": false,
+      "studentNameBase64": "TGVubw==",
+      "studentKeyBase64": "bGVubw=="
+    },
+    {
+      "id": "1796248590315919e05fa1ee4f",
+      "mode": "teacher",
+      "date": "2026-12-31",
+      "start": "06:00",
+      "end": "06:40",
+      "completed": false,
+      "studentNameBase64": "TGVubw==",
+      "studentKeyBase64": "bGVubw=="
     }
   ],
   "untimedGeneralDates": []
