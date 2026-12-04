@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-02T21:58:42.504Z",
+  "updatedAt": "2026-12-04T10:05:17.700Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -6334,8 +6334,8 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "id": "1795645613546f6cc1bced6add8",
       "mode": "teacher",
       "date": "2026-12-04",
-      "start": "20:00",
-      "end": "20:40",
+      "start": "20:30",
+      "end": "21:10",
       "completed": false,
       "studentNameBase64": "5by15bqt5oCh",
       "studentKeyBase64": "5by15bqt5oCh"
