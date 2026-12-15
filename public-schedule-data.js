@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-15T10:00:47.231Z",
+  "updatedAt": "2026-12-15T11:10:58.622Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -6597,6 +6597,16 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "completed": false,
       "studentNameBase64": "SGF6ZWwgQ2hlZQ==",
       "studentKeyBase64": "aGF6ZWwgY2hlZQ=="
+    },
+    {
+      "id": "1797333050761e24a3ef2a350c",
+      "mode": "teacher",
+      "date": "2026-12-16",
+      "start": "20:00",
+      "end": "20:40",
+      "completed": false,
+      "studentNameBase64": "6JSh5a6c5L+u",
+      "studentKeyBase64": "6JSh5a6c5L+u"
     }
   ],
   "untimedGeneralDates": []
