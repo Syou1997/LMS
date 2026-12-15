@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-07T11:44:46.733Z",
+  "updatedAt": "2026-12-15T10:00:47.231Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -6484,6 +6484,116 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "date": "2026-12-10",
       "start": "20:00",
       "end": "21:30",
+      "completed": false,
+      "studentNameBase64": "SGF6ZWwgQ2hlZQ==",
+      "studentKeyBase64": "aGF6ZWwgY2hlZQ=="
+    },
+    {
+      "id": "179714020639795424d1a17967",
+      "mode": "teacher",
+      "date": "2027-01-05",
+      "start": "20:30",
+      "end": "22:00",
+      "completed": false,
+      "studentNameBase64": "Tmljb2xl",
+      "studentKeyBase64": "bmljb2xl"
+    },
+    {
+      "id": "179714020639750e76b6d80387",
+      "mode": "teacher",
+      "date": "2027-01-12",
+      "start": "20:30",
+      "end": "22:00",
+      "completed": false,
+      "studentNameBase64": "Tmljb2xl",
+      "studentKeyBase64": "bmljb2xl"
+    },
+    {
+      "id": "179714020639748abe261e84478",
+      "mode": "teacher",
+      "date": "2027-01-19",
+      "start": "20:30",
+      "end": "22:00",
+      "completed": false,
+      "studentNameBase64": "Tmljb2xl",
+      "studentKeyBase64": "bmljb2xl"
+    },
+    {
+      "id": "1797140206397f004e67177a6",
+      "mode": "teacher",
+      "date": "2027-01-26",
+      "start": "20:30",
+      "end": "22:00",
+      "completed": false,
+      "studentNameBase64": "Tmljb2xl",
+      "studentKeyBase64": "bmljb2xl"
+    },
+    {
+      "id": "1797328733703c97ec67368ec1",
+      "mode": "teacher",
+      "date": "2027-01-04",
+      "start": "20:30",
+      "end": "21:10",
+      "completed": false,
+      "studentNameBase64": "5by15bqt5oCh",
+      "studentKeyBase64": "5by15bqt5oCh"
+    },
+    {
+      "id": "179732873370390541a734e0008",
+      "mode": "teacher",
+      "date": "2027-01-11",
+      "start": "20:30",
+      "end": "21:10",
+      "completed": false,
+      "studentNameBase64": "5by15bqt5oCh",
+      "studentKeyBase64": "5by15bqt5oCh"
+    },
+    {
+      "id": "17973287337038c29e7c7617b7",
+      "mode": "teacher",
+      "date": "2027-01-18",
+      "start": "20:30",
+      "end": "21:10",
+      "completed": false,
+      "studentNameBase64": "5by15bqt5oCh",
+      "studentKeyBase64": "5by15bqt5oCh"
+    },
+    {
+      "id": "1797328733703b96e76f8b53d5",
+      "mode": "teacher",
+      "date": "2027-01-25",
+      "start": "20:30",
+      "end": "21:10",
+      "completed": false,
+      "studentNameBase64": "5by15bqt5oCh",
+      "studentKeyBase64": "5by15bqt5oCh"
+    },
+    {
+      "id": "1797328807288386f93cbfaf8d",
+      "mode": "teacher",
+      "date": "2026-12-20",
+      "start": "20:00",
+      "end": "21:30",
+      "completed": false,
+      "studentNameBase64": "SGF6ZWwgQ2hlZQ==",
+      "studentKeyBase64": "aGF6ZWwgY2hlZQ=="
+    },
+    {
+      "id": "17973288072880363d7fa88b128",
+      "mode": "teacher",
+      "date": "2026-12-23",
+      "start": "20:00",
+      "end": "21:30",
+      "completed": false,
+      "studentNameBase64": "SGF6ZWwgQ2hlZQ==",
+      "studentKeyBase64": "aGF6ZWwgY2hlZQ=="
+    },
+    {
+      "id": "1797328830784e4f18014bfac6",
+      "mode": "teacher",
+      "date": "2026-12-27",
+      "start": "21:00",
+      "end": "22:30",
       "completed": false,
       "studentNameBase64": "SGF6ZWwgQ2hlZQ==",
       "studentKeyBase64": "aGF6ZWwgY2hlZQ=="
