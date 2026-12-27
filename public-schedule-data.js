@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-21T21:47:44.481Z",
+  "updatedAt": "2026-12-27T04:35:23.060Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -6663,6 +6663,66 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "completed": false,
       "studentNameBase64": "6JSh5a6c5L+u",
       "studentKeyBase64": "6JSh5a6c5L+u"
+    },
+    {
+      "id": "1798345795744dfd811eaf9e018",
+      "mode": "teacher",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "end": "19:40",
+      "completed": false,
+      "studentNameBase64": "5p6X5a2Q6Zm4",
+      "studentKeyBase64": "5p6X5a2Q6Zm4"
+    },
+    {
+      "id": "179834579574479add367bbfb",
+      "mode": "teacher",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "end": "19:40",
+      "completed": false,
+      "studentNameBase64": "5p6X5a2Q6Zm4",
+      "studentKeyBase64": "5p6X5a2Q6Zm4"
+    },
+    {
+      "id": "17983457957449356e713ef9fd",
+      "mode": "teacher",
+      "date": "2027-01-27",
+      "start": "19:00",
+      "end": "19:40",
+      "completed": false,
+      "studentNameBase64": "5p6X5a2Q6Zm4",
+      "studentKeyBase64": "5p6X5a2Q6Zm4"
+    },
+    {
+      "id": "179834579574465877e44feb8b",
+      "mode": "teacher",
+      "date": "2027-02-03",
+      "start": "19:00",
+      "end": "19:40",
+      "completed": false,
+      "studentNameBase64": "5p6X5a2Q6Zm4",
+      "studentKeyBase64": "5p6X5a2Q6Zm4"
+    },
+    {
+      "id": "17983457957444c48fc8b9309a",
+      "mode": "teacher",
+      "date": "2027-02-17",
+      "start": "19:00",
+      "end": "19:40",
+      "completed": false,
+      "studentNameBase64": "5p6X5a2Q6Zm4",
+      "studentKeyBase64": "5p6X5a2Q6Zm4"
+    },
+    {
+      "id": "179834579574449416c919332f",
+      "mode": "teacher",
+      "date": "2027-02-24",
+      "start": "19:00",
+      "end": "19:40",
+      "completed": false,
+      "studentNameBase64": "5p6X5a2Q6Zm4",
+      "studentKeyBase64": "5p6X5a2Q6Zm4"
     }
   ],
   "untimedGeneralDates": []
