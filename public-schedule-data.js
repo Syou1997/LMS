@@ -1,6 +1,6 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-27T04:35:23.060Z",
+  "updatedAt": "2026-12-27T22:42:46.281Z",
   "selectedYear": 2026,
   "selectedMonth": 11,
   "settings": {
@@ -9,8 +9,8 @@ window.TEACHER_PUBLIC_SCHEDULE = {
     "showTeacherName": false,
     "baseTimeZone": "UTC+08:00",
     "baseTimeZoneLabel": "台北（GMT+8）",
-    "displayTimeZone": "UTC+09:00",
-    "displayTimeZoneLabel": "東京（GMT+9）",
+    "displayTimeZone": "UTC+08:00",
+    "displayTimeZoneLabel": "台北（GMT+8）",
     "customTimeZones": []
   },
   "students": [
@@ -6723,6 +6723,26 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "completed": false,
       "studentNameBase64": "5p6X5a2Q6Zm4",
       "studentKeyBase64": "5p6X5a2Q6Zm4"
+    },
+    {
+      "id": "17983612675724ab0f30dc98ac",
+      "mode": "teacher",
+      "date": "2026-12-28",
+      "start": "19:30",
+      "end": "20:00",
+      "completed": false,
+      "studentNameBase64": "6JSh5rKb5ra1",
+      "studentKeyBase64": "6JSh5rKb5ra1"
+    },
+    {
+      "id": "1798411356881b23f8d6fe8d7c",
+      "mode": "teacher",
+      "date": "2026-12-28",
+      "start": "20:45",
+      "end": "21:15",
+      "completed": false,
+      "studentNameBase64": "5p6X56WI55Sr",
+      "studentKeyBase64": "5p6X56WI55Sr"
     }
   ],
   "untimedGeneralDates": []
