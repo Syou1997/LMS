@@ -1,16 +1,16 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-29T01:44:49.479Z",
-  "selectedYear": 2026,
-  "selectedMonth": 11,
+  "updatedAt": "2026-12-29T05:47:56.997Z",
+  "selectedYear": 2027,
+  "selectedMonth": 0,
   "settings": {
     "teacherName": "Syou",
     "announcement": "0.不用在意是否約的時間太晚，老師能接就代表能上，不用這麼客氣!\n\n1.跟老師預約上課時間時，如果沒有特別備註是日本還是台灣時間，那老師一律當成台灣時間。如果是住在澳洲或是英國的同學，預約的時候請一律用「日本時間」來跟老師預約。範例:老師我要約日本時間的8/19 18:00~19:30，一次兩堂課，謝謝。\n\n2.預約課程的時候，不一定只能約整點。範例:老師我要約8/19的 19:40 可以嗎? 像這樣也是可以的。",
     "showTeacherName": false,
     "baseTimeZone": "UTC+08:00",
     "baseTimeZoneLabel": "台北（GMT+8）",
-    "displayTimeZone": "UTC+09:00",
-    "displayTimeZoneLabel": "東京（GMT+9）",
+    "displayTimeZone": "UTC+08:00",
+    "displayTimeZoneLabel": "台北（GMT+8）",
     "customTimeZones": []
   },
   "students": [
@@ -6569,7 +6569,7 @@ window.TEACHER_PUBLIC_SCHEDULE = {
     {
       "id": "1797328733703b96e76f8b53d5",
       "mode": "teacher",
-      "date": "2027-01-25",
+      "date": "2027-01-28",
       "start": "20:30",
       "end": "21:10",
       "completed": false,
