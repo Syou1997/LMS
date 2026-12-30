@@ -1,8 +1,8 @@
 window.TEACHER_PUBLIC_SCHEDULE = {
   "version": 3,
-  "updatedAt": "2026-12-30T03:55:42.976Z",
-  "selectedYear": 2026,
-  "selectedMonth": 11,
+  "updatedAt": "2026-12-30T15:20:23.938Z",
+  "selectedYear": 2027,
+  "selectedMonth": 0,
   "settings": {
     "teacherName": "Syou",
     "announcement": "0.不用在意是否約的時間太晚，老師能接就代表能上，不用這麼客氣!\n\n1.跟老師預約上課時間時，如果沒有特別備註是日本還是台灣時間，那老師一律當成台灣時間。如果是住在澳洲或是英國的同學，預約的時候請一律用「日本時間」來跟老師預約。範例:老師我要約日本時間的8/19 18:00~19:30，一次兩堂課，謝謝。\n\n2.預約課程的時候，不一定只能約整點。範例:老師我要約8/19的 19:40 可以嗎? 像這樣也是可以的。",
@@ -101,6 +101,10 @@ window.TEACHER_PUBLIC_SCHEDULE = {
     {
       "nameBase64": "5rSq6Yi65am3",
       "keyBase64": "5rSq6Yi65am3"
+    },
+    {
+      "nameBase64": "6JSh5rKb5ra1",
+      "keyBase64": "6JSh5rKb5ra1"
     }
   ],
   "events": [
@@ -6811,6 +6815,86 @@ window.TEACHER_PUBLIC_SCHEDULE = {
       "completed": false,
       "studentNameBase64": "6JSh5rKb5ra1",
       "studentKeyBase64": "6JSh5rKb5ra1"
+    },
+    {
+      "id": "1798643860647d89f8ab7a8d388",
+      "mode": "teacher",
+      "date": "2027-01-02",
+      "start": "20:00",
+      "end": "20:40",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "179864390272929a71c9bcbb8a8",
+      "mode": "teacher",
+      "date": "2027-01-04",
+      "start": "21:30",
+      "end": "22:10",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "1798643902729c4dcee0ab6963",
+      "mode": "teacher",
+      "date": "2027-01-11",
+      "start": "21:30",
+      "end": "22:10",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "17986439027294d1039f784e508",
+      "mode": "teacher",
+      "date": "2027-01-18",
+      "start": "21:30",
+      "end": "22:10",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "1798643902729dcb7ce2efcb768",
+      "mode": "teacher",
+      "date": "2027-01-25",
+      "start": "21:30",
+      "end": "22:10",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "17986439390059666080c905728",
+      "mode": "teacher",
+      "date": "2027-01-07",
+      "start": "20:20",
+      "end": "21:00",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "1798643939005c933f4fbd3ce18",
+      "mode": "teacher",
+      "date": "2027-01-14",
+      "start": "20:20",
+      "end": "21:00",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
+    },
+    {
+      "id": "17986439390052c0577f87ea1e",
+      "mode": "teacher",
+      "date": "2027-01-21",
+      "start": "20:20",
+      "end": "21:00",
+      "completed": false,
+      "studentNameBase64": "5p2O5a6J5Za7",
+      "studentKeyBase64": "5p2O5a6J5Za7"
     }
   ],
   "untimedGeneralDates": []
