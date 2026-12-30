@@ -886,7 +886,7 @@ body.mode-general .mode-choice label:has(input:checked) {
 
 .platform-edit-row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 64px 64px;
+    grid-template-columns: minmax(0, 1fr) 64px 80px 64px;
     gap: 8px;
     align-items: center;
 }
@@ -897,6 +897,22 @@ body.mode-general .mode-choice label:has(input:checked) {
     padding: 4px;
     border-radius: 8px;
     background: #ffffff;
+}
+
+.platform-order-controls {
+    display: flex;
+    gap: 4px;
+}
+
+.platform-order-controls .btn {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+}
+
+.platform-order-controls .btn:disabled {
+    opacity: .35;
+    cursor: default;
 }
 
 .expense-row {

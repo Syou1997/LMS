@@ -596,7 +596,7 @@ function syncSettingsModeUI() {
         $("settingsPlatformInput").placeholder = "綜合檢視模式無法修改";
         $("settingsItemHint").classList.add("hidden");
     } else {
-        settingsItems = cloneItems(teacher ? settings.platforms : settings.categories);
+        settingsItems = cloneItems(teacher ? settings.platforms : settings.categories).map(item => ({ ...item, originalName: item.name }));
         $("settingsListLabel").innerText = teacher ? "上課平台與顏色" : "行程分類與顏色";
         $("settingsPlatformInput").placeholder = teacher ? "新增平台名稱" : "新增分類名稱";
         $("settingsItemHint").classList.remove("hidden");
@@ -646,15 +646,12 @@ function saveSettingsFromModal() {
     const duplicate = findDuplicateItemName(normalizedItems);
     if (duplicate) return alert(`名稱「${duplicate}」重複，請修正後再儲存。`);
 
-    const oldItems = editableMode === "teacher" ? settings.platforms : settings.categories;
-    oldItems.forEach((oldItem, index) => {
-        const newItem = normalizedItems[index];
-        if (!newItem || oldItem.name === newItem.name) return;
-        events.forEach(eventItem => {
-            if (editableMode === "teacher" && eventItem.platform === oldItem.name) eventItem.platform = newItem.name;
-            if (editableMode === "general" && eventItem.category === oldItem.name) eventItem.category = newItem.name;
-        });
+    const renamedItems = new Map(normalizedItems.filter(item => item.originalName).map(item => [item.originalName, item.name]));
+    events.forEach(eventItem => {
+        const field = editableMode === "teacher" ? "platform" : "category";
+        if (renamedItems.has(eventItem[field])) eventItem[field] = renamedItems.get(eventItem[field]);
     });
+    normalizedItems.forEach(item => delete item.originalName);
 
     const selectedBaseTimeZone = readTimezoneSelection("settingsBaseTimezone");
     const selectedDisplayTimeZone = readTimezoneSelection("settingsDisplayTimezone");
@@ -683,6 +680,7 @@ function saveSettingsFromModal() {
 }
 
 function addModeItem(type) {
+    if (type === "settings") syncSettingsItemRows();
     const input = $(type === "setup" ? "setupPlatformInput" : "settingsPlatformInput");
     const value = input.value.trim();
     if (!value) return;
@@ -695,9 +693,26 @@ function addModeItem(type) {
 }
 
 function removePlatform(type, index) {
+    if (type === "settings") syncSettingsItemRows();
     if (type === "setup") setupItems.splice(index, 1);
     else settingsItems.splice(index, 1);
     renderItemList(type);
+}
+
+function syncSettingsItemRows() {
+    settingsItems = Array.from($("settingsPlatformList").querySelectorAll(".platform-edit-row")).map(row => {
+        const name = row.querySelector(".platform-name-input").value;
+        const color = row.querySelector(".platform-color-input").value;
+        return { name, color, textColor: getReadableTextColor(color), originalName: row.dataset.originalName || "" };
+    });
+}
+
+function moveSettingsItem(index, offset) {
+    const target = index + offset;
+    if (target < 0 || target >= settingsItems.length) return;
+    syncSettingsItemRows();
+    [settingsItems[index], settingsItems[target]] = [settingsItems[target], settingsItems[index]];
+    renderItemList("settings");
 }
 
 function renderItemList(type) {
@@ -715,9 +730,13 @@ function renderItemList(type) {
     container.innerHTML = list.map((item, index) => {
         const color = getItemColor(item, index);
         return `
-            <div class="platform-edit-row">
+            <div class="platform-edit-row" data-original-name="${escapeHtml(item.originalName || "")}">
                 <input class="platform-name-input" type="text" value="${escapeHtml(item.name)}" placeholder="名稱">
                 <input class="platform-color-input" type="color" value="${color}" ${index >= 10 ? "disabled" : ""}>
+                <div class="platform-order-controls">
+                    <button type="button" class="btn btn-cancel" title="${l("上移", "上へ", "Move up")}" aria-label="${l("上移", "上へ", "Move up")}" onclick="moveSettingsItem(${index}, -1)" ${index === 0 ? "disabled" : ""}>&#8593;</button>
+                    <button type="button" class="btn btn-cancel" title="${l("下移", "下へ", "Move down")}" aria-label="${l("下移", "下へ", "Move down")}" onclick="moveSettingsItem(${index}, 1)" ${index === list.length - 1 ? "disabled" : ""}> &darr;</button>
+                </div>
                 <button type="button" class="btn btn-cancel" onclick="removePlatform('${type}', ${index})">刪除</button>
             </div>
         `;
@@ -728,7 +747,7 @@ function readSettingsItemRows() {
     return Array.from(document.querySelectorAll(".platform-edit-row")).map((row, index) => {
         const name = row.querySelector(".platform-name-input").value.trim();
         const color = index >= 10 ? "#7f8c8d" : row.querySelector(".platform-color-input").value;
-        return { name, color, textColor: getReadableTextColor(color) };
+        return { name, color, textColor: getReadableTextColor(color), originalName: row.dataset.originalName || "" };
     }).filter(item => item.name);
 }
 
