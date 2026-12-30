@@ -107,7 +107,8 @@ const DEFAULT_STUDENTS = [
     { nameBase64: "6Kix5a2f5qi6", keyBase64: "6Kix5a2f5qi6" },
     { nameBase64: "5by15bqt5oCh", keyBase64: "5by15bqt5oCh" },
     { nameBase64: "6buD5LqR55Cm", keyBase64: "6buD5LqR55Cm" },
-    { nameBase64: "5rSq6Yi65am3", keyBase64: "5rSq6Yi65am3" }
+    { nameBase64: "5rSq6Yi65am3", keyBase64: "5rSq6Yi65am3" },
+    { nameBase64: "6JSh5rKb5ra1", keyBase64: "6JSh5rKb5ra1" }
 ];
 
 const DEFAULT_TIMEZONES = [
